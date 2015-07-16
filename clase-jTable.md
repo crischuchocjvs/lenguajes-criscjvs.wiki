@@ -2,11 +2,11 @@
 
   Para poder usar bien la herramienta JTable, es necesario trabajar con otras herramientas que están vinculadas a su desarrollo, para poder así tener un mejor funcionamiento en el momento de implementar una tabla. Estas herramientas son:
 
-1.- DefaultTableModel
-2.- JScrollPane
-3.- JFrame
-4.- JPanel
-5.- awt(abstract windows toolkit o herramienta de ventana abstracta)
+1. DefaultTableModel
+1. JScrollPane
+1. JFrame
+1. JPanel
+1. awt(abstract windows toolkit o herramienta de ventana abstracta)
 
   **El DefaultTableModel** es una clase que implementa TableModel que contiene todos los métodos necesarios para modificar datos en su interior, añadir filas o columnas y darle a cada columna el nombre que se desee. Para utilizar DefaultTableModel debemos importarla y luego declararla para luego poder usar la clase JTable, un ejemplo es:
 
